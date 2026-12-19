@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/GeoProduct.API/GeoProduct.API.csproj" />
+    <Project Path="src/GeoProduct.Application/GeoProduct.Application.csproj" />
+    <Project Path="src/GeoProduct.Domain/GeoProduct.Domain.csproj" />
+    <Project Path="src/GeoProduct.Infrastructure/GeoProduct.Infrastructure.csproj" />
+  </Folder>
+</Solution>
